@@ -1,0 +1,17 @@
+__pycache__/
+virtualenv/
+virtualenvs/
+.venv/
+venv/
+
+# Large files
+*.pth
+*.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
