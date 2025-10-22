@@ -1,0 +1,421 @@
+   1. Introduction to Computer Science and Programming in Python | Electrical Engineering and Computer Science | MIT OpenCourseWare Browse Course Material Syllabus Instructor Insights Readings Lecture Videos Lecture Slides and Code In-Class Questions and Video Solutions Lecture 1 Lecture 2 Lecture 3 Lecture 4 Lecture 5 Lecture 7 Lecture 8 Lecture 9 Assignments Course Info Instructors Dr
+   2. John Guttag Departments Electrical Engineering and Computer Science As Taught In Fall 2016 Level Undergraduate Topics Engineering Computer Science Algorithms and Data Structures Programming Languages Learning Resource Types assignment Problem Sets notes Lecture Notes theaters Lecture Videos assignment_turned_in Programming Assignments with Examples Download Course menu search Give Now About OCW Help &amp; Faqs Contact Us search GIVE NOW about ocw help &amp; faqs contact us 6
+   3. 0001 | Fall 2016 | Undergraduate Introduction to Computer Science and Programming in Python Menu Syllabus Instructor Insights Readings Lecture Videos Lecture Slides and Code In-Class Questions and Video Solutions Lecture 1 Lecture 2 Lecture 3 Lecture 4 Lecture 5 Lecture 7 Lecture 8 Lecture 9 Assignments Course Description 6
+   4. 0001 Introduction to Computer Science and Programming in Python is intended for students with little or no programming experience
+   5. It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their â¦ Show more 6
+   6. 0001 Introduction to Computer Science and Programming in Python is intended for students with little or no programming experience
+   7. It aims to provide students with an understanding of the role computation can play in solving problems and to help students, regardless of their major, feel justifiably confident of their ability to write small programs that allow them to accomplish useful goals
+   8. The class uses the Python 3
+   9. Show less Course Info Instructors Dr
+  10. John Guttag Departments Electrical Engineering and Computer Science Topics Engineering Computer Science Algorithms and Data Structures Programming Languages Learning Resource Types assignment Problem Sets notes Lecture Notes theaters Lecture Videos assignment_turned_in Programming Assignments with Examples 6
+  11. 0001 is intended to teach basic programming concepts to students with no prior coding experience
+  12. ( Dboybaker , licensed CC-BY-NC-SA) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  13. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  14. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  15. Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare Browse Course Material Syllabus Software Calendar Readings Python Cost Model Binary Search Trees Lecture Notes Lecture Videos Recitation Videos Assignments Exams Related Resources Course Info Instructors Prof
+  16. 006 | Fall 2011 | Undergraduate Introduction to Algorithms Menu Syllabus Software Calendar Readings Python Cost Model Binary Search Trees Lecture Notes Lecture Videos Recitation Videos Assignments Exams Related Resources Course Description This course provides an introduction to mathematical modeling of computational problems
+  17. It covers the common algorithms, algorithmic paradigms, and data structures used to solve these problems
+  18. The course emphasizes the relationship between algorithms and programming, and introduces basic performance measures and â¦ Show more This course provides an introduction to mathematical modeling of computational problems
+  19. It covers the common algorithms, algorithmic paradigms, and data structures used to solve these problems
+  20. The course emphasizes the relationship between algorithms and programming, and introduces basic performance measures and analysis techniques for these problems
+  21. Show less Course Info Instructors Prof
+  22. Srini Devadas Departments Electrical Engineering and Computer Science Topics Engineering Computer Science Algorithms and Data Structures Learning Resource Types theaters Lecture Videos theaters Problem-solving Videos assignment_turned_in Problem Sets with Solutions grading Exams with Solutions assignment_turned_in Programming Assignments with Examples notes Lecture Notes In Problem Set 6, students develop algorithms for solving the 2x2x2 Rubik&rsquo;s Cube
+  23. Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  24. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  25. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  26. Upon completion of 6
+  27. 034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge â¦ Show more This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence
+  28. Upon completion of 6
+  29. 034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge representation, problem solving, and learning in intelligent-system engineering; and appreciate the role of problem solving, vision, and language in understanding human intelligence from a computational perspective
+  30. Show less Course Info Instructor Patrick Henry Winston Departments Electrical Engineering and Computer Science Topics Engineering Computer Science Algorithms and Data Structures Artificial Intelligence Theory of Computation Learning Resource Types grading Exams theaters Lecture Videos theaters Problem-solving Videos assignment Programming Assignments co_present Instructor Insights Somewhere, something went wrong
+  31. ) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  32. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  33. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  34. Machine Learning | Electrical Engineering and Computer Science | MIT OpenCourseWare Browse Course Material Syllabus Readings Lecture Notes Assignments Exams Projects Tools Course Info Instructors Rohit Singh Prof
+  35. 867 | Fall 2006 | Graduate Machine Learning Menu Syllabus Readings Lecture Notes Assignments Exams Projects Tools Course Description 6
+  36. 867 is an introductory course on machine learning which gives an overview of many concepts, techniques, and algorithms in machine learning, beginning with topics such as classification and linear regression and ending up with more recent topics such as boosting, support vector machines, hidden Markov models, and â¦ Show more 6
+  37. 867 is an introductory course on machine learning which gives an overview of many concepts, techniques, and algorithms in machine learning, beginning with topics such as classification and linear regression and ending up with more recent topics such as boosting, support vector machines, hidden Markov models, and Bayesian networks
+  38. The course will give the student the basic ideas and intuition behind modern machine learning methods as well as a bit more formal understanding of how, why, and when they work
+  39. The underlying theme in the course is statistical inference as it provides the foundation for most of the methods covered
+  40. Show less Course Info Instructors Rohit Singh Prof
+  41. Tommi Jaakkola Ali Mohammad Departments Electrical Engineering and Computer Science Topics Engineering Computer Science Algorithms and Data Structures Artificial Intelligence Mathematics Probability and Statistics Science Cognitive Science Learning Resource Types assignment_turned_in Problem Sets with Solutions grading Exams with Solutions notes Lecture Notes Robotic mannequin, &ldquo;Manny&rdquo;, constructed at Pacific Northwest Laboratory
+  42. (Image is taken from Department of Energy&rsquo;s Digital Archive
+  43. ) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  44. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  45. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  46. Linear Algebra | Mathematics | MIT OpenCourseWare Browse Course Material Syllabus Calendar Instructor Insights Video Lectures Final 18
+  47. 06 Lecture 2023 Readings Assignments Exams Study Materials Related Resources Course Info Instructor Prof
+  48. Gilbert Strang Departments Mathematics As Taught In Spring 2010 Level Undergraduate Topics Mathematics Linear Algebra Learning Resource Types theaters Lecture Videos assignment_turned_in Problem Sets with Solutions grading Exams with Solutions co_present Instructor Insights Download Course menu search Give Now About OCW Help &amp; Faqs Contact Us search GIVE NOW about ocw help &amp; faqs contact us 18
+  49. 06 | Spring 2010 | Undergraduate Linear Algebra Menu Syllabus Calendar Instructor Insights Video Lectures Final 18
+  50. 06 Lecture 2023 Readings Assignments Exams Study Materials Related Resources Course Description This is a basic subject on matrix theory and linear algebra
+  51. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants, eigenvalues, similarity, and positive definite matrices
+  52. Course Info Instructor Prof
+  53. Gilbert Strang Departments Mathematics Topics Mathematics Linear Algebra Learning Resource Types theaters Lecture Videos assignment_turned_in Problem Sets with Solutions grading Exams with Solutions co_present Instructor Insights These windows in Philadelphia represent a beautiful block matrix
+  54. ) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  55. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  56. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  57. Introduction to Astronomy | Physics | MIT OpenCourseWare Browse Course Material Syllabus Readings Assignments Exams Study Materials Related Resources Course Info Instructor Prof
+  58. Saul Rappaport Departments Physics Earth, Atmospheric, and Planetary Sciences As Taught In Spring 2006 Level Undergraduate Topics Science Physics Astrophysics Learning Resource Types assignment_turned_in Problem Sets with Solutions grading Exams Download Course menu search Give Now About OCW Help &amp; Faqs Contact Us search GIVE NOW about ocw help &amp; faqs contact us 8
+  59. 282J | Spring 2006 | Undergraduate Introduction to Astronomy Menu Syllabus Readings Assignments Exams Study Materials Related Resources Course Description Introduction to Astronomy provides a quantitative introduction to the physics of the solar system, stars, the interstellar medium, the galaxy, and theÂ universe, as determined from a variety of astronomical observations and models
+  60. Course Info Instructor Prof
+  61. Saul Rappaport Departments Physics Earth, Atmospheric, and Planetary Sciences Topics Science Physics Astrophysics Learning Resource Types assignment_turned_in Problem Sets with Solutions grading Exams Astronomers selected an uncluttered area of the sky in the constellation Ursa Major (the Big Bear) and pointed the Hubble Space Telescope at a single spot for 10 days
+  62. The many, separate exposures combined made the Deep Field image above
+  63. (Image courtesy of R
+  64. Williams, as presented on NASA &rsquo;s Astronomy Picture of the Day site
+  65. ) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  66. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  67. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  68. Astrophysics I | Physics | MIT OpenCourseWare Browse Course Material Syllabus Calendar Readings Assignments Course Info Instructor Prof
+  69. Deepto Chakrabarty Departments Physics As Taught In Spring 2006 Level Graduate Topics Science Physics Astrophysics Learning Resource Types assignment Problem Sets Download Course menu search Give Now About OCW Help &amp; Faqs Contact Us search GIVE NOW about ocw help &amp; faqs contact us 8
+  70. 901 | Spring 2006 | Graduate Astrophysics I Menu Syllabus Calendar Readings Assignments Course Description This course provides a graduate-level introduction to stellar astrophysics
+  71. It covers a variety of topics, ranging from stellar structure and evolution to galactic dynamics and dark matter
+  72. Course Info Instructor Prof
+  73. Deepto Chakrabarty Departments Physics Topics Science Physics Astrophysics Learning Resource Types assignment Problem Sets An artist&rsquo;s vision of an exotic binary system illustrates how matter is drawn from the roughly solar-mass star into the black hole
+  74. (Image courtesy of M
+  75. Weiss (CXC), NASA on the Astronomy Picture of the Day Web site
+  76. ) Download Course Over 2,500 courses & materials Freely sharing knowledge with learners and educators around the world
+  77. Learn more Â© 2001â2025 Massachusetts Institute of Technology Accessibility Creative Commons License Terms and Conditions Proud member of: Â© 2001â2025 Massachusetts Institute of Technology You are leaving MIT OpenCourseWare close Please be advised that external sites may have terms and conditions, including license rights, that differ from ours
+  78. MIT OCW is not responsible for any content on third party sites, nor does a link suggest an endorsement of those sites and/or their content
+  79. Learn JavaScript | Codecademy Skip to Content Loading menu bar Loading menu bar Search Search Free Course Learn JavaScript Learn how to use JavaScript — a powerful and flexible programming language for adding website interactivity
+  80. It powers dynamic behavior on websites (like this one) and plays an important role in many fields, like front- and back-end engineering, game and mobile development, virtual reality, and more
+  81. In this course, you’ll learn JavaScript fundamentals that will be helpful as you dive deeper into more advanced topics
+  82. Skills you&#x27;ll gain Build core programming concepts Learn object-oriented concepts Read and write JavaScript Syllabus 11 lessons • 12 projects • 9 quizzes Expand all sections 1 Welcome to Learn JavaScript Learn about what the JavaScript course has in store
+  83. 2 Introduction In this course, you will learn about JavaScript data types, built-in methods, and variables
+  84. 3 Conditionals Learn how to use if, else if, else, switch, and ternary syntax to control the flow of a program in JavaScript
+  85. 4 Functions Learn about JavaScript function syntax, passing data to functions, the return keyword, ES6 arrow functions, and concise body syntax
+  86. 5 Scope Learn about global and block level scope in JavaScript
+  87. 6 Arrays In this course, you will learn about arrays, a data structure in JavaScript used to store lists of data
+  88. 7 Loops In this course, you will learn how to use for and while loops to execute blocks of code multiple times
+  89. Certificate of completion available with Plus or Pro Earn a certificate of completion and showcase your accomplishment on your resume or LinkedIn
+  90. Show all 10 modules Start The platform Hands-on learning AI-assisted learning Make progress faster with our AI Learning Assistant, a tool that automatically understands your current course, instructions, and solution code — and gives you instant, personalized feedback
+  91. Real-world projects Take what you&#x27;re learning into the real world
+  92. Choose from guided projects that help you solidify new concepts — or test yourself with independent projects designed to build your portfolio
+  93. Job-readiness checker See how well your skills and experience meet the requirements for jobs you&#x27;re interested in
+  94. AI generates a personalized report to show you how ready you are for your dream job and where to improve to qualify for a role
+  95. Interview simulator Use AI to identify strengths and get personalized, actionable feedback to improve your interviewing skills
+  96. Easily see what&#x27;s needed to improve your skills — no matter what stage you&#x27;re at in your career
+  97. Assessments Test new skills as you learn them so you can better understand and apply new concepts
+  98. You&#x27;ll also see which topics need more review and get practice recommendations to continue to improve
+  99. Explore features Projects in this course practice Project Kelvin Weather In this project, we&#x27;re going to practice variables and printing to the console in JavaScript so you can hone your skills and feel confident taking them to the real world
+ 100. You&#x27;ve got to master the basics
+ 101. Get comfortable with these fundamentals
+ 102. practice Project Dog Years In this project, we&#x27;re going to practice variables and strings in JavaScript so you can hone your skills and feel confident taking them to the real world
+ 103. These concepts will help you use your data to output information to your users
+ 104. practice Project Magic Eight Ball Build a virtual Magic Eight Ball using control flow in JavaScript
+ 105. You’ll practice building decision-making into your programs and gain confidence in writing more robust JavaScript code
+ 106. Diagonal A Dense Meet the creator of the course Meet the full team Checker Dense Kenny Lin Software Engineer at Codecademy Kenny is the Domain Manager for the Web Development Domain at Codecademy
+ 107. He contributed to a wide range of courses and paths at Codecademy, including JavaScript, Bootstrap, Handlebars, Phaser
+ 108. js, Go, Swift, TypeScript, and Lua
+ 109. Meet the full team Grid Regular Grid Regular Earn a certificate of completion Show your network you&#x27;ve done the work by earning a certificate of completion for each course or path you finish
+ 110. Show proof Receive a certificate that demonstrates you&#x27;ve completed a course or path
+ 111. Build a collection The more courses and paths you complete, the more certificates you collect
+ 112. Share with your network Easily add certificates of completion to your LinkedIn profile to share your accomplishments
+ 113. Learn JavaScript course ratings and reviews 4
+ 114. 48 out of 5 stars 31,979 ratings 5 stars 66% 4 stars 23% 3 stars 7% 2 stars 1% 1 star 3% Checker Dense Super interactive course that spells most of the abstract parts of this language into an easy-to-digest manner
+ 115. There&#x27;s a lot of insight in the forum and I thought it was the most conducive to progress, as I found that some of my &quot;classmates&quot; were also having similar questions to mine
+ 116. Verified Learner Checker Dense Each step of the course was clearly explained and the activities naturally deepened my understanding of each concept
+ 117. I finished it feeling more confident in my knowledge of JavaScript than I have with other courses of similar content
+ 118. Verified Learner Checker Dense I recently had the opportunity to dive into the JavaScript course offered by Codecademy, and I must say it was an exceptional learning experience
+ 119. The course stands out as a comprehensive and well-structured program that caters to learners of all levels, from beginners to more advanced developers
+ 120. Verified Learner Our learners work at Google Logo Meta Logo Apple Logo EA Logo Amazon Logo IBM Logo Microsoft Logo Reddit Logo Spotify Logo Uber Logo YouTube Logo Instagram Logo Frequently asked questions about JavaScript What is JavaScript
+ 121. JavaScript is one of the most popular languages in the world
+ 122. It’s powerful and versatile, and with HTML and CSS, it forms the foundation of modern web development
+ 123. What does JavaScript do
+ 124. What kind of jobs can JavaScript get me
+ 125. Why is JavaScript so popular as a first coding language
+ 126. Why is JavaScript so popular
+ 127. What do I need to know before learning JavaScript
+ 128. Are Java and JavaScript the same
+ 129. Join over 50 million learners and start Learn JavaScript today
+ 130. Start Looking for something else
+ 131. Related resources Article Why JavaScript Is Essential Learn what is JavaScript and why it is the most popular programming language
+ 132. Discover its history, web development role, backend capabilities, and future potential in technology
+ 133. Article Why learn JavaScript foundations
+ 134. Learn more about why you should build a strong foundation in JavaScript when you first learn the language
+ 135. Article What is JavaScript
+ 136. What is JavaScript, and how does it work
+ 137. Related courses and paths Free course Learn JavaScript: Fundamentals Learn how to control the flow of a program and use JavaScript to power dynamic behaviors on websites
+ 138. Checker Dense Beginner Friendly
+ 139. Beginner Friendly 4 hours 4 hours Skill path Create a Back-End App with JavaScript Learn how to build back-end web APIs using Express
+ 140. js, SQL, and a Node
+ 141. Checker Dense Includes 8 Courses Includes 8 Courses Checker Dense With Certificate With Certificate Checker Dense Beginner Friendly
+ 142. Beginner Friendly 30 hours 30 hours Free course Learn JavaScript: Functions and Scope Define and reuse logic with functions and scope variables for effective data access
+ 143. Checker Dense Beginner Friendly
+ 144. Assessments Auto-graded quizzes and immediate feedback help you reinforce your skills as you learn
+ 145. Certificate of Completion Earn a document to prove you&#x27;ve completed a course or path that you can share with your network
+ 146. 0 ( 10,976 ratings ) Top Instructor Andrew Ng DeepLearning
+ 147. AI 51 Courses â¢ 9,201,119 learners Top Instructor Aarti Bagul 6 Courses â¢ 1,112,629 learners Top Instructor Geoff Ladwig DeepLearning
+ 148. AI 6 Courses â¢ 1,112,629 learners Eddy Shyu DeepLearning
+ 149. AI 17 Courses â¢ 1,386,563 learners OK Top Instructor Enroll for free Starts Oct 12 1,069,353 already enrolled 3 modules Gain insight into a topic and learn the fundamentals
+ 150. 9 (30,502 reviews) Beginner level Recommended experience Recommended experience Beginner level Basic coding (for loops, functions, if/else statements) &amp; high school-level math (arithmetic, algebra) Other math concepts will be explained OK Flexible schedule 3 weeks at 10 hours a week Learn at your own pace 98% Most learners liked this course 3 modules Gain insight into a topic and learn the fundamentals
+ 151. Learn new concepts from industry experts Gain a foundational understanding of a subject or tool Develop job-relevant skills with hands-on projects Earn a shareable career certificate There are 3 modules in this course In the first course of the Machine Learning Specialization, you will: â¢ Build machine learning models in Python using popular machine learning libraries NumPy and scikit-learn
+ 152. â¢ Build and train supervised machine learning models for prediction and binary classification tasks, including linear regression and logistic regression The Machine Learning Specialization is a foundational online program created in collaboration between DeepLearning
+ 153. AI and Stanford Online
+ 154. In this beginner-friendly program, you will learn the fundamentals of machine learning and how to use these techniques to build real-world AI applications
+ 155. This Specialization is taught by Andrew Ng, an AI visionary who has led critical research at Stanford University and groundbreaking work at Google Brain, Baidu, and Landing
+ 156. AI to advance the AI field
+ 157. This 3-course Specialization is an updated and expanded version of Andrewâs pioneering Machine Learning course, rated 4
+ 158. 9 out of 5 and taken by over 4
+ 159. 8 million learners since it launched in 2012
+ 160. It provides a broad introduction to modern machine learning, including supervised learning (multiple linear regression, logistic regression, neural networks, and decision trees), unsupervised learning (clustering, dimensionality reduction, recommender systems), and some of the best practices used in Silicon Valley for artificial intelligence and machine learning innovation (evaluating and tuning models, taking a data-centric approach to improving performance, and more
+ 161. ) By the end of this Specialization, you will have mastered key concepts and gained the practical know-how to quickly and powerfully apply machine learning to challenging real-world problems
+ 162. If youâre looking to break into AI or build a career in machine learning, the new Machine Learning Specialization is the best place to start
+ 163. Week 1: Introduction to Machine Learning Module 1 â¢ 7 hours to complete Module details Welcome to the Machine Learning Specialization
+ 164. You&#x27;re joining millions of others who have taken either this or the original course, which led to the founding of Coursera, and has helped millions of other learners, like you, take a look at the exciting world of machine learning
+ 165. What&#x27;s included 20 videos 1 reading 3 assignments 1 app item 4 ungraded labs Show info about module content 20 videos â¢ Total 146 minutes Welcome to machine learning
+ 166. â¢ 2 minutes Applications of machine learning â¢ 4 minutes What is machine learning
+ 167. AI Forum to ask questions, get support, or share amazing ideas
+ 168. You&#x27;ll also learn some methods for improving your model&#x27;s training and performance, such as vectorization, feature scaling, feature engineering and polynomial regression
+ 169. At the end of the week, you&#x27;ll get to practice implementing linear regression in code
+ 170. You&#x27;ll learn how to predict categories using the logistic regression model
+ 171. You&#x27;ll learn about the problem of overfitting, and how to handle this problem with a method called regularization
+ 172. You&#x27;ll get to practice implementing logistic regression with regularization at the end of this week
+ 173. Share it on social media and in your performance review
+ 174. Instructors Instructor ratings Instructor ratings We asked all learners to give feedback on our instructors based on the quality of their teaching style
+ 175. 0 ( 10,976 ratings ) Top Instructor Andrew Ng DeepLearning
+ 176. AI 51 Courses â¢ 9,201,119 learners View all 4 instructors Instructors Instructor ratings We asked all learners to give feedback on our instructors based on the quality of their teaching style
+ 177. 0 ( 10,976 ratings ) Top Instructor Andrew Ng DeepLearning
+ 178. AI 51 Courses â¢ 9,201,119 learners Top Instructor Aarti Bagul 6 Courses â¢ 1,112,629 learners Top Instructor Geoff Ladwig DeepLearning
+ 179. AI 6 Courses â¢ 1,112,629 learners Eddy Shyu DeepLearning
+ 180. AI 17 Courses â¢ 1,386,563 learners OK Offered by DeepLearning
+ 181. AI Learn more Offered by DeepLearning
+ 182. AI is an education technology company that develops a global community of AI talent
+ 183. AI&#x27;s expert-led educational experiences provide AI practitioners and non-technical professionals with the necessary tools to go all the way from foundational basics to advanced application, empowering them to build an AI-powered future
+ 184. OK Stanford University Learn more Offered by Stanford University The Leland Stanford Junior University, commonly referred to as Stanford University or Stanford, is an American private research university located in Stanford, California on an 8,180-acre (3,310 ha) campus near Palo Alto, California, United States
+ 185. OK Explore more from Machine Learning Recommended Specializations Related Status: Free Trial Free Trial D DeepLearning
+ 186. AI Machine Learning Specialization Status: Free Trial Free Trial I IBM Supervised Machine Learning: Regression Course Status: Free Trial Free Trial D DeepLearning
+ 187. AI Advanced Learning Algorithms Course Status: Free Trial Free Trial D DeepLearning
+ 188. AI Unsupervised Learning, Recommenders, Reinforcement Learning Course Show 8 more Why people choose Coursera for their career Felipe M
+ 189. Learner since 2018 &quot;To be able to take courses at my own pace and rhythm has been an amazing experience
+ 190. I can learn whenever it fits my schedule and mood
+ 191. Learner since 2020 &quot;I directly applied the concepts and skills I learned from my courses to an exciting new project at work
+ 192. Learner since 2021 &quot;When I need courses on topics that my university doesn&#x27;t offer, Coursera is one of the best places to go
+ 193. &quot;Learning isn&#x27;t just about being better at your job: it&#x27;s so much more than that
+ 194. Coursera allows me to learn without limits
+ 195. &quot; Learner reviews 4
+ 196. 9 30,502 reviews 5 stars 91
+ 197. 65% 4 stars 7
+ 198. 20% 3 stars 0
+ 199. 67% 2 stars 0
+ 200. 16% 1 star 0
+ 201. 30% Showing 3 of 30502 M MA 5 Reviewed on Jan 28, 2025 I&#x27;ve really enjoyed learning about Machine Learning in such a guided way
+ 202. It will continue to inspire me to learn more about AI
+ 203. Thank you Andrew Ng, DeepLearning
+ 204. AI, Standford ONLINE, and Coursera
+ 205. A AA 4 Reviewed on Apr 30, 2023 Optional Lab lot more time than mentioned without prior experience of python and libraries used
+ 206. Its estimated time should be change, it&#x27;s a lot more than 1 hour
+ 207. Video and exercises are very good
+ 208. R RG 5 Reviewed on Aug 31, 2024 The course was excellent, and I gained valuable knowledge throughout
+ 209. I am also grateful for the financial aid, which allowed me to complete the program successfully
+ 210. Thank you for this opportunity
+ 211. To access the course materials, assignments and to earn a Certificate, you will need to purchase the Certificate experience when you enroll in a course
+ 212. You can try a Free Trial instead, or apply for Financial Aid
+ 213. The course may offer &#x27;Full Course, No Certificate&#x27; instead
+ 214. This option lets you see all course materials, submit required assessments, and get a final grade
+ 215. This also means that you will not be able to purchase a Certificate experience
+ 216. What will I get if I subscribe to this Specialization
+ 217. When you enroll in the course, you get access to all of the courses in the Specialization, and you earn a certificate when you complete the work
+ 218. Your electronic Certificate will be added to your Accomplishments page - from there, you can print your Certificate or add it to your LinkedIn profile
+ 219. Is financial aid available
+ 220. In select learning programs, you can apply for financial aid or a scholarship if you canât afford the enrollment fee
+ 221. If fin aid or scholarship is available for your learning program selection, youâll find a link to apply on the description page
+ 222. How to Highlight Duplicates in Google Sheets How to Learn Artificial Intelligence Popular Cybersecurity Certifications Preparing for the PMP Certification Signs You Will Get the Job After an Interview What Is Artificial Intelligence
+ 223. Competition Product Updates Trust &amp; Security User Stories Get Grammarly It&#x27;s free Contact Sales Log in Grammarly Blog: Your Ultimate Writing Resource Academic Writing Grammarly Authorship Just Got a Major Update: Here’s What It Means for Students and Instructors Staff Picks Understanding AI Is Using AI Cheating
+ 224. How to Use It Responsibly for School Writing Process How to Brainstorm: 5 Simple Steps for Stronger, More Organized Writing Business Writing How to Use Grammarly Like a Technical Writing Pro Writing Grammarly Authorship is Now Available in Canvas LMS Company Grammarly Expands Beyond English With AI Writing Assistance in 5 New Languages Product Now Available: Write Confidently in 5 New Languages Company Grammarly Named to the 2025 Forbes Cloud 100 List Writing Revising vs
+ 225. Proofreading: What’s the Difference
+ 226. Free English Grammar Lessons and Tests Grammar-Monster
+ 227. com ( #gm ) glossary confused words punctuation lists spelling & vocabulary games & tests more
+ 228. Grammar Monster our story
+ 229. Free English Grammar Lessons and Tests sitemap &#9656; home page Welcome to Grammar Monster
+ 230. We have hundreds of lessons, tests, games, and word lists covering everything from basic vocabulary to tips for advanced writers
+ 231. The site is packed with teaching resources, including video lessons, printable word lists, and shareable tests
+ 232. There is no log-in, and everything is free
+ 233. There are a couple of ads, and that's how I fund the site
+ 234. (There are no ads in the lesson content
+ 235. ) What Do You Want
+ 236. Are you training for your black belt in grammar
+ 237. Are you teaching new learners
+ 238. Here are 10 sample lessons at different levels of requirement
+ 239. Remember that these are just samples
+ 240. We have thousands of free lessons, tests, and videos
+ 241. I'm a tutor of absolute beginners
+ 242. 100s useful words by category (lesson and games) 2
+ 243. "telling the time" (interactive lesson) 3
+ 244. "counting in English" (lesson & game) 4
+ 245. "introducing yourself" (role-play lesson) 5
+ 246. "talking about your family" (role-play lesson) 6
+ 247. "colours" (games & flashcards) 7
+ 248. "frequency adverbs" (games & flashcards) 8
+ 249. "ordinal numbers & fractions" (games & flashcards) 9
+ 250. "English for beginners" (list of lessons & resources) I'm a tutor looking for word games & grammar tests
+ 251. Match the pairs (for learning the "parts of speech") 2
+ 252. "Look-cover-write-check" (for vocabulary & spelling) 3
+ 253. "Word Builder" (for vocabulary) 4
+ 254. "Word Up" (for advanced vocabulary) 5
+ 255. "HangMan" (for vocabulary) 6
+ 256. 1,000 useful words (drag-and-drop game) 7
+ 257. "Fish" game (for identifying adverbs) 8
+ 258. "Bubble pop" game (for identifying prepositions) 9
+ 259. Match-the-pairs game (for identifying pronouns) 10
+ 260. Insert-the-punctuation test (for all punctuation) I'm a native speaker new to grammatical terms
+ 261. "The Parts of speech" (video) 2
+ 262. "Warm up" lesson on adjectives 3
+ 263. Full lesson on nouns 4
+ 264. "Warm up" lesson on verbs 6
+ 265. Introduction to verb conjugation 7
+ 266. Introduction to grammatical "number" 8
+ 267. Full lesson on phrases 9
+ 268. Introduction to sentence types 10
+ 269. Full lesson on the "parts of speech" I'm a native speaker taking my grammar to an advanced level
+ 270. Singular "they" (video) 9
+ 271. Ending a sentence with a preposition (the nuances) 10
+ 272. Apostrophes for joint ownership I'm a student who wants to expand my writing skills
+ 273. The run-on sentence (a killer lesson
+ 274. Verbs of attribution (for referencing) 3
+ 275. Using "however" properly 4
+ 276. Most common punctuation errors 5
+ 277. Hyphens in compound adjectives 6
+ 278. Commas before "which," "that," and "who" 7
+ 279. Apostrophes in time expressions 8
+ 280. Square brackets in quotations 9
+ 281. Commas with fronted adverbials 10
+ 282. Commas before conjunctions (and, but, or, etc
+ 283. ) I'm a business person who wants to sharpen my writing
+ 284. Writing parallel lists (important lesson
+ 285. Selecting the right words (i
+ 286. Avoiding the run-on sentence (a common error) 4
+ 287. Using "however" properly 5
+ 288. Using hyphens in compound adjectives 6
+ 289. Understanding subject-verb agreement 7
+ 290. Using commas before "which," "that," and "who" 8
+ 291. Using commas before conjunctions (and, but, or, etc
+ 292. Saving words with participle phrases 10
+ 293. Explaining through analogies I'm a creative writer who wants to improve flair
+ 294. Anastrophe (playing with word order) 2
+ 295. Metonyms (using associated words) 3
+ 296. Emotive language (being judge and jury) 4
+ 297. Assonance (adding flair with vowels) 5
+ 298. Consonance (adding flair with consonants) 6
+ 299. Anaphora (repeating deliberately) 7
+ 300. Zeugma (playing with sentence structure) 8
+ 301. Ethos (writing to influence) 9
+ 302. Point of view (writing to engage) 10
+ 303. Analogies (painting pictures with words) I want to create my own curriculum
+ 304. choose your own lessons, tests, or videos from the sitemap Grammar Monster is a one-man show (if we don't count my Jack Russell)
+ 305. If you like the content and style, please promote it
+ 306. If you're a training company, a school, or a home-school community, then please provide a link on your site to any useful Grammar Monster lessons
+ 307. It really, really helps keep "the local patisseries afloat in the wake of the Walmarts
+ 308. " If you do, please let me know
+ 309. If Grammar Monster doesn't have the lesson you need, let me know too &ndash; I'll write it
+ 310. Right, let's do some grammar
+ 311. Word Lists top 50 adjectives top 30 adverbs top 3 conjunctions top 10 interjections top 50 nouns top 10 prepositions top 10 irregular verbs top 10 regular verbs 100 most common verbs More word lists
+ 312. Vocabulary Lessons for Beginners or Kids vocabulary tests and e-flashcards multi-choice vocabulary tests 1500+ important words role-play scenarios Spelling Lessons for Beginners or Kids top 10 spelling rules how to improve your spelling top 20 misspellings stress placement in English words Grammar Lessons for Beginners or Kids verbs for kids nouns for kids adjectives for kids adverbs for kids prepositions for kids pronouns for kids conjunctions for kids List of Tests and Games WordUp
+ 313. word-builder game hangman game countdown Wordle speed test (multi-discipline) memory test (with grammar angle) Tetris test (confused words) WordUp
+ 314. word-builder game hangman game countdown Wordle speed test (multi-discipline) memory test (with grammar angle) Tetris test (confused words) --> hundreds more tests and games
+ 315. Miscellaneous Lists A-Z Irregular Verbs Tattoo Fails Collective Nouns for Animals Latin Terms Library of Video Lessons favo(u)rite-word lists A-Z Irregular Verbs Tattoo Fails Collective Nouns for Animals Latin Terms Library of Video Lessons favo(u)rite-word lists --> Paper-Free Learning All of our lessons have confirmatory tests, which are editable and, if necessary, printable
+ 316. To save paper, you can download the tests as Word documents for email attachments or as PowerPoints for classroom tests
+ 317. You can even send the tests using messaging apps such as WhatsApp, Google Classroom, and Messenger
+ 318. Read more about paper-free learning
+ 319. This page was written by Craig Shrives
+ 320. You might also like
+ 321. See our A-Z glossary Try our grammar tests and games Help us improve
+ 322. please tell us Use #gm to find us quicker
+ 323. share copy Create a QR code
+ 324. create QR teachers' zone play: timed grammar test Word Builder (Create lots of words
+ 325. ) WordUp (Build a ladder of words
+ 326. ) Wordle (Find today's secret word
+ 327. ) Hangman (Find the secret word
+ 328. ) Countdown (Find the longest word
+ 329. ) Look-cover-write-check (Learn words
+ 330. ) Tetris (easily confused words) confidence game (easily confused words) lists common grammar errors spelling and vocabulary lessons easily confused words common misspellings FAQs by writers read: mnemonic devices (remembering techniques) how to improve spelling 10 Random Grammar Questions expand to full page show as slides send as homework print as handout Pick Another 10 More Games and Tests We have hundreds of games and tests
+ 331. Appositives Articles: A versus An Using Articles Prepositions Prepositions for Time, Place, and Introducing Objects Prepositions of Direction: To, On (to), In (to) Prepositions of Location: At, In, On Prepositions of Spatial Relationship Pronouns Using Pronouns Clearly Pronoun Case Reflexive Pronouns Gendered Pronouns &amp; Singular &#8220;They&#8221; Relative Pronouns Introduction and General Usage in Defining Clauses Relative Pronouns in Non-defining Clauses Defining vs
+ 332. Non-Defining and ESL Tips Count and Noncount Nouns Count and Noncount Nouns: Basic Rules Count and Noncount Nouns (with Plurals, Articles, and Quantity Words) Count and Noncount Nouns (with Articles and Adjectives) Making Subjects and Verbs Agree Verb Tenses Introduction to Verb Tenses Passive Verbs Active Verb Tenses Verb Tense Consistency Verbs with Helpers Active Verb Tenses Irregular Verbs Irregular Verbs: Overview and List Commonly Confused Verbs That vs
+ 333. Which Suggested Resources Style Guide Overview MLA Guide APA Guide Chicago Guide OWL Exercises Purdue OWL General Writing Grammar Grammar Grammar Welcome to the Purdue OWL This page is brought to you by the OWL at Purdue University
+ 334. When printing this page, you must include the entire legal notice
+ 335. Copyright &#169;1995-2018 by The Writing Lab &amp; The OWL at Purdue and Purdue University
+ 336. This material may not be published, reproduced, broadcast, rewritten, or redistributed without permission
+ 337. Use of this site constitutes acceptance of our terms and conditions of fair use
+ 338. These OWL resources will help you use correct grammar in your writing
+ 339. This area includes resources on grammar topics, such as count and noncount nouns, articles (a versus an), subject-verb agreement, and prepositions
+ 340. Grammar-related exercises can be found here
+ 341. In this section Spelling: Common Words that Sound Alike This resource covers common spelling errors including accept/except, ei/ie, noun plurals, and &#8211;ible/able
+ 342. Writing Numbers This section discusses numbers, how to write them correctly, and when to use numerical expressions instead
+ 343. Appositives This handout defines appositives and explains how they are used
+ 344. Articles: A versus An This short handout deals with which article to use before a noun -- "a" or "an
+ 345. " Using Articles This handout discusses the differences between indefinite articles (a/an) and definite articles (the)
+ 346. Making Subjects and Verbs Agree Ever get "subject/verb agreement" as an error on a paper
+ 347. This handout will help you understand this common grammar problem
+ 348. Active Verb Tenses This handout gives some examples of the different tenses verbs can have
+ 349. Which Subsections Adjective or Adverb This worksheet discusses the differences between adjectives and adverbs
+ 350. It defines adjectives and adverbs, shows what each can do, and offers several examples of each in use
+ 351. Click here for some examples
+ 352. How to Use Adjectives and Adverbs This resource provides basic guidelines of adjective and adverb use
+ 353. Prepositions This section deals with prepositions and their standard uses
+ 354. Pronouns This section has information about how to use pronouns correctly
+ 355. Relative Pronouns This handout provides detailed rules and examples for the usage of relative pronouns (that, who, whom, whose, which, where, when, and why)
+ 356. Count and Noncount Nouns This handout discusses the differences between count nouns and noncount nouns
+ 357. Count nouns can be pluralized; noncount nouns cannot
+ 358. Verb Tenses This handout explains and describes the sequence of verb tenses in English
+ 359. Irregular Verbs This handout contains a list and discussion of common irregular verbs
+ 360. Resources Communication OneCampus Portal Brightspace BoilerConnect Office 365 Outlook myPurdue Campus Faculty and Staff Human Resources Careers Colleges and Schools Directory Campus Map CLA Resources Academics CLA Faculty &amp; Staff Research Students THiNK Magazine &amp; News Online Writing Lab People About Us Meet the Dean Alumni &amp; Friends Student Excellence and Community Giving Questions Contact Us Purdue OWL is a registered trademark
+ 361. Copyright &#169;2025 by The On-Campus Writing Lab &#160;&amp; The OWL at Purdue &#160;and Purdue University
+ 362. This material may not be published, reproduced, broadcast, rewritten, or redistributed without permission
+ 363. This website collects and publishes the ideas of individuals who have contributed those ideas in their capacities as faculty-mentored student scholars
+ 364. The materials collected here do not express the views of, or positions held by, Purdue University
+ 365. Use of this site constitutes acceptance of our terms and conditions of fair use
+ 366. Slang & Trending Words Games & Quizzes New Challenges Every Day Quordle Pilfer Octordle Tightrope Revealed Name That Thing More Games & Quizzes Word of the Day October 11, 2025 languid Definition, examples, &amp; podcast Get Word of the Day in your inbox
+ 367. Grammar &amp; Usage See All The Difference Between 'i
+ 368. ' For example, the different ways to use them in a sentence Words Commonly Mispronounced 18 words even you might be mispronouncing Democracy or Republic: What's the difference
+ 369. And which is the United States
+ 370. How to Use Em Dashes (—), En Dashes (–) , and Hyphens (-) Be dashing—and do it well See All Advertisement Games &amp; Quizzes See All Can you solve 4 words at once
+ 371. Play A daily word puzzle Play Pick the best words
+ 372. Play The party starts at eight Play See All Wordplay See All Ten Painless Ways to Improve Your Vocabulary Simple but Intelligent Word Choices 'Za' and 9 Other Words to Help You Win at SCRABBLE 10 words expert players use Even More Bird Names that Sound Like Insults (and Sometimes Are) We just can’t bananaquit them How to use [Sic] It's not just for pointing out errors
+ 373. See All Advertisement Time Traveler Find words from the year you were born … and beyond
+ 374. And who put it there, anyway
+ 375. 'Nip it in the butt' or 'Nip it in the bud'
+ 376. We're gonna stop you right there How to Remember the Spelling of 'Definitely' A definitive answer
+ 377. Delivered to your inbox
+ 378. Our pronunciation help, synonyms, usage and grammar tips set the standard
+ 379. Go beyond dictionary lookups with Word of the Day, facts and observations on language, lookup trends, and wordplay from the editors at Merriam-Webster Dictionary
+ 380. © 2025 Merriam-Webster, Incorporated
+ 381. com | Meanings &amp; Definitions of English Words Games Daily Crossword Word Puzzle Word Finder All games Featured Word of the Day Word of the Year New words Language stories All featured Culture Slang Emoji Memes Acronyms Gender and sexuality All culture Writing tips Writing hub Grammar essentials Commonly confused All writing tips Games Featured Culture Writing tips Word of the Day October 11, 2025 fallal [ fal- lal ] Meaning and examples Start each day with the Word of the Day in your inbox
+ 382. Sign Up By clicking &quot;Sign Up&quot;, you are accepting Dictionary
+ 383. com Terms &amp; Conditions and Privacy Policies
+ 384. Today Writing tips How to Write a Scary Story: Tips to Haunt Your Readers Interested in crafting the next big thriller or a spooky short story
+ 385. Here are some tips to get started
+ 386. Advertisement Games Game on
+ 387. Try our word games for word lovers of all levels
+ 388. Daily Crossword Hurdle Word Puzzle Word Wipe Play 80+ games Advertisement Featured This Week in Words 🌎 This Week in Words: News from October 4–October 10, 2025 Emoji IRL How Are You Using the Face in Clouds Emoji 😶‍🌫️
+ 389. Writing Why Do We Capitalize the Pronoun &quot;I&quot;
+ 390. Trending Words All Book Lovers Should Add to Their Lingo Library Do You Have a &quot;Passenger Princess&quot; In Your Car
+ 391. Micro: the Big (and Small) Difference 15 Cool Words to Add to Your Vocabulary Frites, Chips, and More: French Fries Around the World Advertisement Newsletter Word Up
+ 392. Sign up for the Dictionary
+ 393. com newsletter, perfect for word nerds and word learners alike
+ 394. Sign Up By clicking &quot;Sign Up&quot;, you are accepting Dictionary
+ 395. com Terms &amp; Conditions and Privacy Policies
+ 396. Advertisement Browse # aa bb cc dd ee ff gg hh ii jj kk ll mm nn oo pp qq rr ss tt uu vv ww xx yy zz About Careers Contact us Cookies, terms, &amp; privacy Do not sell my info Help Follow us Get the Word of the Day every day
+ 397. Sign up By clicking &quot;Sign Up&quot;, you are accepting Dictionary
+ 398. com Terms &amp; Conditions and Privacy Policies
+ 399. com - Learn Words - English Dictionary SKIP TO CONTENT Dictionary Vocabulary Lists VocabTrainer™ Look up a word, learn it forever
+ 400. I am looking for
+ 401. A dictionary for learning A scientific and fun way to improve vocabulary A fun way to improve vocabulary A better way to teach words Vocabulary Bowl is in season
+ 402. Season ends in 20251130 Rally students to work together and learn new words in the Vocabulary Bowl
+ 403. Learn more FOR EVERYONE A dictionary for learning Whether you’re looking up a specific word or just browsing, you’ll find a universe of friendly explanations and fun activities designed to educate and entertain
+ 404. Learn more FOR LEARNERS A scientific and fun way to improve vocabulary Play games and compete in activities on your own or with participants from around the globe
+ 405. With our advanced teaching algorithm and study tools, get ready for your vocabulary to expand
+ 406. Subscribe now FOR EDUCATORS A better way to teach words Engage your students with a fast-paced Vocab Jam, assign ready-made word lists for thousands of books and topics, and more
+ 407. Start your free trial Learn more Success Stories Teachers and learners are doing amazing things with Vocabulary
+ 408. com See more An award-winning teaching & learning experience Put your school on the map Join the Vocabulary Bowl Words mastered Jams played Questions answered Get involved Sign up now (it’s free
+ 409. ) Whether you’re a teacher or a learner, Vocabulary
+ 410. com can put you or your class on the path to systematic vocabulary improvement
+ 411. A division of IXL Learning &bull; All Rights Reserved
+ 412. Create a New List
+ 413. A division of IXL Learning &bull; All Rights Reserved
+ 414. Test Your Level More
+ 415. English Change Language English فارسی 中文 ไทย ဗမာစာ 한국어 አማርኛ Afaan Oromoo ትግርኛ Courses Grammar Pronunciation Vocabulary News More
+ 416. Search Courses home Courses Grammar home Grammar Pronunciation home Pronunciation Vocabulary home Vocabulary News home News Quizzes More
+ 417. Test Your Level More
+ 418. Welcome to BBC Learning English Latest content Astrid and Eden look for another letter Listen to a conversation about driving Advanced level pronunciation NEW: 6 Minute English Choose your level Featured topics Learn to talk about travel and transport All our topic pages New series Watch the whole series now
+ 419. Listen to our new grammar podcast Learn English from news headlines Try our quizzes Have you tried
+ 420. The BBC is not responsible for the content of external sites
+ 421. Read about our approach to external linking
